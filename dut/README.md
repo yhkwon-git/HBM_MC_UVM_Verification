@@ -1,6 +1,6 @@
 # DUT
 
-`dut/rtl/`의 13개 파일은 [Mini_DRAM_Controller](https://github.com/yhkwon-git/Mini_DRAM_Controller) 태그 `names`의 `rtl/` 파일과 동일하다 (수정 없음, RTL 로직 기준 v4 controller).
+`dut/rtl/`의 13개 파일은 [Mini_DRAM_Controller](https://github.com/yhkwon-git/Mini_DRAM_Controller) 태그 `v4-rtl`의 `rtl/` 파일과 동일하다 (수정 없음, RTL 로직 기준 v4 controller).
 
 - Top: `mem_ctrl_top` = `host_if` + `mem_ctrl` + `dram_model`
 - Geometry: 4 Bank (2 Bank Group x 2), 256 Row, 16 Column, 32-bit Data, 14-bit Word Address
