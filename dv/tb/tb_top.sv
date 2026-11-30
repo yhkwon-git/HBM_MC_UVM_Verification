@@ -35,7 +35,7 @@ module tb_top;
 
   initial begin
     uvm_config_db #(virtual mc_host_bus_if)::set(null, "uvm_test_top.env.host.*", "vif", hif);
-    run_test("mc_smoke_test");
+    run_test("mc_smoke_test");  // +UVM_TESTNAME overrides
   end
 
 endmodule

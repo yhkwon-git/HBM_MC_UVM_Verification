@@ -17,5 +17,6 @@ dut/rtl/mem_ctrl_top.sv
 dv/host_agent/mc_host_bus_if.sv
 dv/host_agent/mc_host_agent_pkg.sv
 dv/env/mc_env_pkg.sv
+dv/seq/mc_seq_pkg.sv
 dv/tests/mc_test_pkg.sv
 dv/tb/tb_top.sv

@@ -1,0 +1,14 @@
+# Regression list: <tag> <test> [plusarg ...]
+# Every line runs once per seed (flow\regress.ps1 -Seeds).
+smoke        mc_smoke_test
+raw          mc_raw_test
+seq          mc_rand_test PATTERN=seq
+rand         mc_rand_test PATTERN=rand
+stride       mc_rand_test PATTERN=stride
+hotbank      mc_rand_test PATTERN=hotbank
+rowhit       mc_rand_test PATTERN=rowhit
+mixed        mc_rand_test PATTERN=mixed
+mixed_rd90   mc_rand_test PATTERN=mixed RD_PCT=90
+mixed_wr90   mc_rand_test PATTERN=mixed RD_PCT=10
+mixed_nobp   mc_rand_test PATTERN=mixed BP_PCT=0 GAP_MAX=0
+mixed_bp80   mc_rand_test PATTERN=mixed BP_PCT=80 BP_MAX=16
